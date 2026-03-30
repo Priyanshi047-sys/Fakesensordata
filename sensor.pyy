@@ -1,0 +1,16 @@
+import requests
+
+while True:
+    data = {
+        "device_id": "sensor_1",
+        "soil_moisture": random.randint(30, 80),
+        "timestamp": time.time()
+    }
+
+    try:
+        requests.post("http://127.0.0.1:5000/data", json=data)
+        print("Sent:", data)
+    except:
+        print("Server not running")
+
+    time.sleep(5)

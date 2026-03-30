@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain IoT Dashboard</title>
+</head>
+<body>
+
+<h1>🔍 Search Sensor Data</h1>
+
+<input type="text" id="assetId" placeholder="Enter Asset ID (e.g., asset1)">
+<button onclick="search()">Search</button>
+
+<pre id="result"></pre>
+
+<script>
+function search() {
+    let assetId = document.getElementById("assetId").value;
+
+    fetch('/query/' + assetId)
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("result").innerText = JSON.stringify(data, null, 2);
+    })
+    .catch(err => {
+        document.getElementById("result").innerText = "Error fetching data";
+    });
+}
+</script>
+
+</body>
+</html>

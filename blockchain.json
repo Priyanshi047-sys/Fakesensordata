@@ -1,0 +1,122 @@
+[
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 61,
+        "timestamp": 1774501391.5838459
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 63,
+        "timestamp": 1774501391.590644
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 55,
+        "timestamp": 1774501396.597683
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 44,
+        "timestamp": 1774501396.602227
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 33,
+        "timestamp": 1774501401.61113
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 69,
+        "timestamp": 1774501401.6174688
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 69,
+        "timestamp": 1774501406.625422
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 44,
+        "timestamp": 1774501406.632687
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 43,
+        "timestamp": 1774501411.6426601
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 60,
+        "timestamp": 1774501411.650068
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 32,
+        "timestamp": 1774501416.659341
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 74,
+        "timestamp": 1774501416.665806
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 76,
+        "timestamp": 1774501421.6750221
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 54,
+        "timestamp": 1774501421.681229
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 37,
+        "timestamp": 1774501426.68489
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 58,
+        "timestamp": 1774501426.691589
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 53,
+        "timestamp": 1774501431.7011058
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 77,
+        "timestamp": 1774501431.7088761
+    },
+    {
+        "device_id": "sensor_1",
+        "api_key": "key123",
+        "soil_moisture": 36,
+        "timestamp": 1774501436.717094
+    },
+    {
+        "device_id": "sensor_2",
+        "api_key": "key456",
+        "soil_moisture": 69,
+        "timestamp": 1774501436.724449
+    }
+]
